@@ -9,6 +9,10 @@ import Dashboard from './pages/Dashboard';
 import Login from './pages/Login';
 import Register from './pages/Register';
 import AdminDashboard from './pages/AdminDashboard';
+import Destinations from './pages/Destinations';
+import Offers from './pages/Offers';
+import Support from './pages/Support';
+import Footer from './components/Footer';
 
 function AnimatedRoutes() {
   const location = useLocation();
@@ -22,6 +26,9 @@ function AnimatedRoutes() {
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
         <Route path="/admin" element={<AdminDashboard />} />
+        <Route path="/destinations" element={<Destinations />} />
+        <Route path="/offers" element={<Offers />} />
+        <Route path="/support" element={<Support />} />
       </Routes>
     </AnimatePresence>
   );
@@ -32,9 +39,10 @@ function App() {
     <Router>
       <div className="bg-gradients"></div>
       <Navbar />
-      <div className="pt-24 pb-12">
+      <div className="pt-24 pb-12 min-h-[calc(100vh-400px)]">
         <AnimatedRoutes />
       </div>
+      <Footer />
     </Router>
   );
 }

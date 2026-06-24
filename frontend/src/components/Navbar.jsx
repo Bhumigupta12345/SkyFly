@@ -34,6 +34,9 @@ function Navbar() {
         </Link>
         
         <div className="flex gap-6 items-center">
+          <Link to="/destinations" className={`nav-link ${isActive('/destinations')}`}>Destinations</Link>
+          <Link to="/offers" className={`nav-link ${isActive('/offers')}`}>Offers</Link>
+          <Link to="/support" className={`nav-link ${isActive('/support')}`}>Support</Link>
           <Link to="/" className={`nav-link ${isActive('/')}`}>Search Flights</Link>
           {user?.role === 'ADMIN' && (
             <Link to="/admin" className={`nav-link ${isActive('/admin')} flex items-center gap-2 text-secondary font-bold`}>
