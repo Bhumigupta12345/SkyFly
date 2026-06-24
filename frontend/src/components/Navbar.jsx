@@ -30,7 +30,7 @@ function Navbar() {
       <div className="container flex justify-between items-center">
         <Link to="/" className="flex items-center gap-2 text-xl font-bold" style={{ color: 'white', textDecoration: 'none' }}>
           <Plane className="text-primary" />
-          <span>Aero<span className="text-primary">Sync</span></span>
+          <span>Sky<span className="text-primary">Fly</span></span>
         </Link>
         
         <div className="flex gap-6 items-center">

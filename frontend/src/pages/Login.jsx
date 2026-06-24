@@ -10,8 +10,8 @@ function Login() {
 
   const handleLogin = (e) => {
     e.preventDefault();
-    // Mock login logic - if admin@aerosync.com, pretend they are admin
-    if (email === 'admin@aerosync.com') {
+    // Mock login logic - if admin@SkyFly.com, pretend they are admin
+    if (email === 'admin@SkyFly.com') {
       localStorage.setItem('user', JSON.stringify({ email, role: 'ADMIN' }));
       navigate('/admin');
     } else {
@@ -33,7 +33,7 @@ function Login() {
             <LogIn size={24} />
           </div>
           <h2 className="text-2xl font-bold">Welcome Back</h2>
-          <p className="text-muted">Sign in to your AeroSync account</p>
+          <p className="text-muted">Sign in to your SkyFly account</p>
         </div>
 
         <form onSubmit={handleLogin}>
@@ -45,7 +45,7 @@ function Login() {
               className="input-field focus:ring-2" 
               value={email}
               onChange={e => setEmail(e.target.value)} 
-              placeholder="e.g. admin@aerosync.com"
+              placeholder="e.g. admin@SkyFly.com"
             />
           </div>
           <div className="input-group mb-6">

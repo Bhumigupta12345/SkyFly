@@ -29,7 +29,7 @@ function Register() {
             <UserPlus size={24} />
           </div>
           <h2 className="text-2xl font-bold">Create Account</h2>
-          <p className="text-muted">Join AeroSync for a seamless experience</p>
+          <p className="text-muted">Join SkyFly for a seamless experience</p>
         </div>
 
         <form onSubmit={handleRegister}>

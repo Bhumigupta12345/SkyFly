@@ -1,8 +1,8 @@
-# ✈️ AeroSync: Flight Booking & Inventory Management
+# ✈️ SkyFly: Flight Booking & Inventory Management
 
-![AeroSync Dashboard Mockup](https://via.placeholder.com/1200x600/1e1e24/6366f1?text=AeroSync+-+Flight+Booking+System)
+![SkyFly Dashboard Mockup](https://via.placeholder.com/1200x600/1e1e24/6366f1?text=SkyFly+-+Flight+Booking+System)
 
-A modern, high-performance **Flight Booking and Inventory Management System** designed with a beautiful Glassmorphism aesthetic. AeroSync provides a seamless experience for users to book flights and a powerful real-time dashboard for administrators to manage flight inventories.
+A modern, high-performance **Flight Booking and Inventory Management System** designed with a beautiful Glassmorphism aesthetic. SkyFly provides a seamless experience for users to book flights and a powerful real-time dashboard for administrators to manage flight inventories.
 
 ## ✨ Features
 
@@ -66,7 +66,7 @@ npm run dev
 
 ## 📖 API Documentation (Swagger UI)
 
-AeroSync includes fully interactive REST API documentation generated via Swagger. 
+SkyFly includes fully interactive REST API documentation generated via Swagger. 
 
 Once the backend is running, navigate to:  
 👉 **[http://localhost:8080/swagger-ui.html](http://localhost:8080/swagger-ui.html)**
@@ -78,7 +78,7 @@ You can view all available endpoints (`/api/flights`, `/api/bookings`) and execu
 ## 🧪 Testing the Application
 
 1. **User Flow:** Open `localhost:5173`, search for a flight (e.g., New York to London), and complete the mock checkout process.
-2. **Admin Flow:** Click "Sign In" and use the email `admin@aerosync.com`. An "Admin" tab will appear in the navigation bar allowing you to manage the flight inventory.
+2. **Admin Flow:** Click "Sign In" and use the email `admin@SkyFly.com`. An "Admin" tab will appear in the navigation bar allowing you to manage the flight inventory.
 
 ---
 
